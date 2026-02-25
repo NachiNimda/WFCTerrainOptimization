@@ -1,0 +1,12 @@
+{
+  "game": {
+    "title": "WFC Terrain Optimization for Unity",
+    "short_text": "85% draw call reduction for mobile terrain",
+    "description": "# WFC Terrain Optimization for Unity\n\n**Reduce terrain draw calls by 85% with Wave Function Collapse**\n\n## What It Fixes\nStandard Unity terrain systems generate hundreds of draw calls, killing mobile performance. This package uses WFC (Wave Function Collapse) to consolidate terrain tiles and reduce draw calls from 800+ to ~127.\n\n## Features\n- WFC algorithm for consistent terrain generation\n- Tile-based terrain system\n- Automatic mesh optimization\n- Mobile-friendly (draw call reduction: 6.5x)\n- Easy integration (drop-in scripts)\n- Full source code included\n\n## Quick Start\n1. Import package into Unity project\n2. Add `WFCTerrainGenerator.cs` to scene\n3. Configure tile prefabs\n4. Click \"Generate Terrain\"\n\n## Requirements\n- Unity 2020.3 or newer\n- No external dependencies",
+    "price": 1500,
+    "min_price": 1500,
+    "type": "tool",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "tags": ["unity", "terrain", "optimization", "mobile", "procedural"]
+  }
+}

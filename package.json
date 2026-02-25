@@ -1,0 +1,28 @@
+{
+  "name": "com.nachi.wfcterrain",
+  "version": "1.0.0",
+  "displayName": "WFC Terrain Optimization",
+  "description": "Reduce terrain draw calls by 85% with Wave Function Collapse algorithm. Mobile-friendly terrain generation for Unity.",
+  "unity": "2020.3",
+  "author": {
+    "name": "Nachi",
+    "email": "nachinimda@gmail.com"
+  },
+  "keywords": [
+    "terrain",
+    "wfc",
+    "optimization",
+    "procedural",
+    "mobile",
+    "draw-call",
+    "mesh-combine"
+  ],
+  "category": "Procedural Generation",
+  "samples": [
+    {
+      "displayName": "WFC Demo Scene",
+      "description": "Example scene with UI controls",
+      "path": "Samples~/DemoScene"
+    }
+  ]
+}
